@@ -1,6 +1,6 @@
 ---
 title: Centro
 url: /centro/
-latitude: 4.811
-longitude: -75.699
+latitude: 4.81
+longitude: -75.701
 ---
